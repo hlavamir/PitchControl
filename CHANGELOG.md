@@ -6,6 +6,9 @@ features, **patch** = fixes only. Releases are tagged `vX.Y.Z`.
 
 ## Unreleased
 
+### Security
+- **Vite, the frontend's build tool, is updated to 8.4.4**: versions 8.3.0 to 8.3.6 had a critical flaw in Vite's development server (GHSA-p4f5-76q4-ffq7: code execution when that server is reachable from the network). Only developers running `npm run dev` were exposed, and only if they opened the server to the network; the app as released never uses that server, so installed copies are not affected.
+
 ## 1.8.8 — 2026-11-27
 
 ### Added
